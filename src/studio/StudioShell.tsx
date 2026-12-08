@@ -79,6 +79,7 @@ export function StudioShell() {
   } | null>(null);
   const [toast, setToast] = useState<string | null>(null);
   const [publishing, setPublishing] = useState(false);
+  const [bootError, setBootError] = useState<string | null>(null);
 
   const showToast = useCallback((msg: string) => {
     setToast(msg);
@@ -161,8 +162,29 @@ export function StudioShell() {
   }, []);
 
   useEffect(() => {
-    loadAll().catch(err => showToast(`Failed to connect to Studio API: ${(err as Error).message}`));
-  }, [loadAll, showToast]);
+    let cancelled = false;
+    let timer: ReturnType<typeof setTimeout> | null = null;
+
+    const attemptBoot = async () => {
+      try {
+        await loadAll();
+        if (!cancelled) {
+          setBootError(null);
+        }
+      } catch (err) {
+        if (!cancelled) {
+          setBootError((err as Error).message || 'Waiting for Studio API on port 3001...');
+          timer = setTimeout(attemptBoot, 1500);
+        }
+      }
+    };
+
+    void attemptBoot();
+    return () => {
+      cancelled = true;
+      if (timer) clearTimeout(timer);
+    };
+  }, [loadAll]);
 
   const activeProjectId = projectsState?.activeProjectId || 'chronicles_of_mosslight';
   const activeProject = projectsState?.projects.find(p => p.id === activeProjectId);
@@ -303,6 +325,25 @@ export function StudioShell() {
     return (
       <div className="play-stage">
         <strong style={{ fontFamily: 'var(--font-pixel)' }}>Booting Quest Forge Studio...</strong>
+        {bootError && (
+          <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10 }}>
+            <span style={{ fontSize: 12, color: 'var(--text-secondary)', textAlign: 'center', maxWidth: 440 }}>
+              Waiting for Studio API to finish seeding ({bootError}). Retrying automatically...
+            </span>
+            <button
+              type="button"
+              id="btn-retry-studio-boot"
+              className="btn"
+              onClick={() => {
+                void loadAll()
+                  .then(() => setBootError(null))
+                  .catch(err => setBootError((err as Error).message || 'Unable to reach Studio API'));
+              }}
+            >
+              Retry Now
+            </button>
+          </div>
+        )}
       </div>
     );
   }

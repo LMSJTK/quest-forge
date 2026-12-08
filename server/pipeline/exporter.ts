@@ -55,11 +55,23 @@ function resolveDraftAudioFile(audioUrl: string, paths: ProjectPaths): string | 
   return null;
 }
 
+function emptyDirectoryContents(dir: string): void {
+  fs.mkdirSync(dir, { recursive: true });
+  for (const entry of fs.readdirSync(dir)) {
+    fs.rmSync(path.join(dir, entry), { recursive: true, force: true });
+  }
+}
+
 export function mirrorProjectGameDataToPublic(projectGameDataDir = getActivePaths().projectGameDataDir): void {
-  fs.rmSync(PUBLIC_GAME_DATA_DIR, { recursive: true, force: true });
-  fs.mkdirSync(PUBLIC_GAME_DATA_DIR, { recursive: true });
+  emptyDirectoryContents(PUBLIC_GAME_DATA_DIR);
   if (fs.existsSync(projectGameDataDir)) {
-    fs.cpSync(projectGameDataDir, PUBLIC_GAME_DATA_DIR, { recursive: true, force: true });
+    for (const entry of fs.readdirSync(projectGameDataDir)) {
+      fs.cpSync(
+        path.join(projectGameDataDir, entry),
+        path.join(PUBLIC_GAME_DATA_DIR, entry),
+        { recursive: true, force: true },
+      );
+    }
   }
 }
 
@@ -127,8 +139,7 @@ export function exportGameData(): ExportAuditReport {
 
   // Rebuild active project game-data directory cleanly
   const targetDir = paths.projectGameDataDir;
-  fs.rmSync(targetDir, { recursive: true, force: true });
-  fs.mkdirSync(targetDir, { recursive: true });
+  emptyDirectoryContents(targetDir);
 
   // Copy approved sprites
   const exportedSpritesRecord: Record<string, SpriteAssetRecord> = {};

@@ -27,7 +27,7 @@ import {
   type SfxPatchRecord,
 } from '@shared/types/audio';
 import { studioDb } from './schema';
-import { getActivePaths, getActiveProjectId } from '../paths';
+import { PUBLIC_GAME_DATA_DIR, getActivePaths, getActiveProjectId } from '../paths';
 import { generateStarterRawSprite } from './pixelArtGenerator';
 import {
   appendVariantFrameToSprite,
@@ -2052,7 +2052,11 @@ export async function ensureMilestone2Assets(): Promise<void> {
     }
   }
 
-  if (changed) {
+  const publicManifestMissing = !fs.existsSync(path.join(PUBLIC_GAME_DATA_DIR, 'manifest.json'));
+  const projectManifestMissing = !fs.existsSync(
+    path.join(getActivePaths().projectGameDataDir, 'manifest.json'),
+  );
+  if (changed || publicManifestMissing || projectManifestMissing) {
     exportGameData();
   }
 }
