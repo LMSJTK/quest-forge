@@ -1,0 +1,76 @@
+[
+  {
+    "id": "emerald_glade_theme_6502",
+    "name": "Emerald Glade Theme",
+    "prompt": "Compose a 16-bit SNES game soundtrack inspired by this \"Emerald Glade\" (overworld) map canvas.",
+    "mood": "Heroic Overworld",
+    "instruments": [
+      "Brass",
+      "Strings",
+      "Flute"
+    ],
+    "tempo": 118,
+    "model": "lyria-3.5",
+    "audioUrl": "/game-data/audio/music/emerald_glade_theme_6502.wav",
+    "durationSec": 16,
+    "assignedBiome": "overworld",
+    "lyricsOrStructure": "[16-Bit Chiptune Loop • Heroic Overworld • 118 BPM]",
+    "createdFromMapId": "overworld_0_0",
+    "updatedAt": "2026-12-07T19:13:46.710Z"
+  },
+  {
+    "id": "sunlit_valley_theme_6826",
+    "name": "Sunlit Valley Theme",
+    "prompt": "Catchy SNES adventure melody with heroic horn fanfare.",
+    "mood": "Heroic Overworld",
+    "instruments": [
+      "Brass",
+      "Strings",
+      "Flute"
+    ],
+    "tempo": 118,
+    "model": "lyria-3-clip-preview",
+    "audioUrl": "/game-data/audio/music/sunlit_valley_theme_6826.wav",
+    "durationSec": 16,
+    "assignedBiome": "overworld",
+    "lyricsOrStructure": "[16-Bit Chiptune Loop • Heroic Overworld • 118 BPM]",
+    "createdFromMapId": null,
+    "updatedAt": "2026-12-07T18:46:27.030Z"
+  },
+  {
+    "id": "track_overworld_emerald",
+    "name": "Emerald Breeze Overworld",
+    "prompt": "Heroic 16-bit SNES overworld theme with bright brass fanfare and gentle flute arpeggios",
+    "mood": "Heroic Overworld",
+    "instruments": [
+      "Brass",
+      "Flute",
+      "Strings"
+    ],
+    "tempo": 118,
+    "model": "lyria-3.5",
+    "audioUrl": "/game-data/audio/music/track_overworld_emerald.wav",
+    "durationSec": 16,
+    "assignedBiome": "overworld",
+    "lyricsOrStructure": "[Intro 4 bars] -> [Heroic A Theme] -> [Bridge] -> [Loop]",
+    "updatedAt": "2026-12-07T18:30:46.913Z"
+  },
+  {
+    "id": "track_dungeon_mosslight",
+    "name": "Mosslight Sanctum Pulse",
+    "prompt": "Mysterious ancient stone temple theme with deep pulse bass and shimmering crystal bells",
+    "mood": "Mysterious Crystal Cave",
+    "instruments": [
+      "Crystal Bells",
+      "Pulse Bass",
+      "Strings"
+    ],
+    "tempo": 102,
+    "model": "lyria-3-clip-preview",
+    "audioUrl": "/game-data/audio/music/track_dungeon_mosslight.wav",
+    "durationSec": 16,
+    "assignedBiome": "dungeon",
+    "lyricsOrStructure": "[Dungeon Ostinato Loop]",
+    "updatedAt": "2026-12-07T18:30:46.913Z"
+  }
+]

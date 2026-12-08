@@ -1,0 +1,108 @@
+{
+  "id": "dungeon_frost_cavern",
+  "name": "Frost Cavern",
+  "theme": "Frozen Crystal Labyrinth",
+  "signatureItemId": "ice_rod",
+  "entranceRoomId": "dungeon_frost_cavern_1",
+  "bossRoomId": "dungeon_frost_cavern_5",
+  "nodes": [
+    {
+      "id": "dungeon_frost_cavern_n1",
+      "roomId": "dungeon_frost_cavern_1",
+      "name": "Frost Cavern Entry",
+      "gridX": 1,
+      "gridY": 2,
+      "role": "entrance",
+      "rewardType": "none"
+    },
+    {
+      "id": "dungeon_frost_cavern_n2",
+      "roomId": "dungeon_frost_cavern_2",
+      "name": "Guardian Antechamber",
+      "gridX": 2,
+      "gridY": 2,
+      "role": "combat",
+      "rewardType": "small_key"
+    },
+    {
+      "id": "dungeon_frost_cavern_n3",
+      "roomId": "dungeon_frost_cavern_3",
+      "name": "Puzzle Conduit",
+      "gridX": 0,
+      "gridY": 2,
+      "role": "puzzle",
+      "rewardType": "none"
+    },
+    {
+      "id": "dungeon_frost_cavern_n4",
+      "roomId": "dungeon_frost_cavern_4",
+      "name": "ice_rod Vault",
+      "gridX": 0,
+      "gridY": 1,
+      "role": "treasure",
+      "rewardType": "big_key",
+      "rewardItemId": "ice_rod"
+    },
+    {
+      "id": "dungeon_frost_cavern_n5",
+      "roomId": "dungeon_frost_cavern_5",
+      "name": "Frost Cavern Boss Sanctum",
+      "gridX": 1,
+      "gridY": 1,
+      "role": "boss",
+      "rewardType": "boss_heart"
+    },
+    {
+      "id": "dungeon_frost_cavern_n6",
+      "roomId": "dungeon_frost_cavern_6",
+      "name": "Hidden Alcove",
+      "gridX": 1,
+      "gridY": 3,
+      "role": "treasure",
+      "rewardType": "small_key"
+    }
+  ],
+  "edges": [
+    {
+      "id": "dungeon_frost_cavern_e1",
+      "fromRoomId": "dungeon_frost_cavern_1",
+      "toRoomId": "dungeon_frost_cavern_2",
+      "direction": "east",
+      "lockType": "shutter_enemies",
+      "bidirectional": true
+    },
+    {
+      "id": "dungeon_frost_cavern_e2",
+      "fromRoomId": "dungeon_frost_cavern_1",
+      "toRoomId": "dungeon_frost_cavern_3",
+      "direction": "west",
+      "lockType": "small_key",
+      "bidirectional": true
+    },
+    {
+      "id": "dungeon_frost_cavern_e3",
+      "fromRoomId": "dungeon_frost_cavern_3",
+      "toRoomId": "dungeon_frost_cavern_4",
+      "direction": "north",
+      "lockType": "shutter_switch",
+      "bidirectional": true
+    },
+    {
+      "id": "dungeon_frost_cavern_e4",
+      "fromRoomId": "dungeon_frost_cavern_1",
+      "toRoomId": "dungeon_frost_cavern_5",
+      "direction": "north",
+      "lockType": "big_key",
+      "bidirectional": true
+    },
+    {
+      "id": "dungeon_frost_cavern_e5",
+      "fromRoomId": "dungeon_frost_cavern_1",
+      "toRoomId": "dungeon_frost_cavern_6",
+      "direction": "south",
+      "lockType": "open",
+      "bidirectional": true
+    }
+  ],
+  "updatedAt": "2026-12-07T19:14:17.501Z"
+}

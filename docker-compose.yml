@@ -1,0 +1,32 @@
+services:
+  rembg:
+    build: ./rembg
+    ports:
+      - "5001:5001"
+    mem_limit: 2g
+    memswap_limit: 2g
+    restart: on-failure:3
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5001/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 45s
+
+  studio:
+    build: .
+    command: npm run dev
+    ports:
+      - "5173:5173"
+      - "3001:3001"
+    volumes:
+      - ./data:/app/data
+      - ./public/game-data:/app/public/game-data
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - REMBG_URL=http://rembg:5001
+      - PORT=3001
+      - VITE_BUILD_MODE=${VITE_BUILD_MODE:-studio}
+    depends_on:
+      rembg:
+        condition: service_healthy

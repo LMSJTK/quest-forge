@@ -1,0 +1,493 @@
+{
+  "boomerang_whoosh": {
+    "id": "boomerang_whoosh",
+    "name": "Boomerang Spin",
+    "prompt": "Spinning Gale Boomerang flutter",
+    "category": "combat",
+    "sliders": {
+      "pitch": 680,
+      "slide": 4,
+      "duration": 0.14,
+      "crunch": 0.08,
+      "echo": 0.12,
+      "waveform": "triangle"
+    },
+    "jingleNotes": [],
+    "zzfx": [
+      0.75,
+      0.04,
+      680,
+      0.005,
+      0.063,
+      0.077,
+      1,
+      1.2,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0.03,
+      0,
+      0.04,
+      0.12,
+      0.7,
+      0.01,
+      0
+    ],
+    "updatedAt": "2026-12-07T18:30:46.914Z"
+  },
+  "boomerang_whoosh_7946": {
+    "id": "boomerang_whoosh_7946",
+    "name": "Boomerang Whoosh",
+    "prompt": "magical boomerang whoosh",
+    "category": "combat",
+    "sliders": {
+      "pitch": 660,
+      "slide": 6,
+      "duration": 0.18,
+      "crunch": 0.12,
+      "echo": 0.16,
+      "waveform": "triangle"
+    },
+    "zzfx": [
+      0.75,
+      0.04,
+      660,
+      0.005,
+      0.081,
+      0.099,
+      1,
+      1.2,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0.04,
+      0,
+      0.05,
+      0.16,
+      0.7,
+      0.01,
+      0
+    ],
+    "jingleNotes": [],
+    "updatedAt": "2026-12-07T18:46:27.946Z"
+  },
+  "bush_cut": {
+    "id": "bush_cut",
+    "name": "Bush Slice",
+    "prompt": "Crisp leafy bush slash",
+    "category": "combat",
+    "sliders": {
+      "pitch": 440,
+      "slide": -8,
+      "duration": 0.1,
+      "crunch": 0.3,
+      "echo": 0.02,
+      "waveform": "noise"
+    },
+    "jingleNotes": [],
+    "zzfx": [
+      0.75,
+      0.04,
+      440,
+      0.005,
+      0.045,
+      0.055,
+      4,
+      1.2,
+      -8,
+      0,
+      0,
+      0,
+      0,
+      0.35,
+      0,
+      0.14,
+      0.02,
+      0.7,
+      0.01,
+      0
+    ],
+    "updatedAt": "2026-12-07T18:30:46.914Z"
+  },
+  "chest_fanfare": {
+    "id": "chest_fanfare",
+    "name": "Chest Fanfare",
+    "prompt": "Triumphant 4-step item get fanfare",
+    "category": "pickup",
+    "sliders": {
+      "pitch": 660,
+      "slide": 2,
+      "duration": 0.25,
+      "crunch": 0,
+      "echo": 0.2,
+      "waveform": "triangle"
+    },
+    "jingleNotes": [
+      {
+        "step": 0,
+        "midiNote": 69,
+        "durationMs": 120
+      },
+      {
+        "step": 1,
+        "midiNote": 70,
+        "durationMs": 120
+      },
+      {
+        "step": 2,
+        "midiNote": 71,
+        "durationMs": 120
+      },
+      {
+        "step": 3,
+        "midiNote": 72,
+        "durationMs": 420
+      }
+    ],
+    "zzfx": [
+      0.75,
+      0.04,
+      660,
+      0.005,
+      0.113,
+      0.138,
+      1,
+      1.2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.2,
+      0.7,
+      0.01,
+      0
+    ],
+    "updatedAt": "2026-12-07T18:30:46.915Z"
+  },
+  "enemy_hit": {
+    "id": "enemy_hit",
+    "name": "Enemy Impact",
+    "prompt": "Punchy 16-bit monster hit thud",
+    "category": "combat",
+    "sliders": {
+      "pitch": 220,
+      "slide": -10,
+      "duration": 0.14,
+      "crunch": 0.4,
+      "echo": 0.03,
+      "waveform": "sawtooth"
+    },
+    "jingleNotes": [],
+    "zzfx": [
+      0.75,
+      0.04,
+      220,
+      0.005,
+      0.063,
+      0.077,
+      2,
+      1.2,
+      -10,
+      0,
+      0,
+      0,
+      0,
+      0.14,
+      0,
+      0.18,
+      0.03,
+      0.7,
+      0.01,
+      0
+    ],
+    "updatedAt": "2026-12-07T18:30:46.914Z"
+  },
+  "pickup_rupee": {
+    "id": "pickup_rupee",
+    "name": "Gem Pickup",
+    "prompt": "Bright emerald gem chime",
+    "category": "pickup",
+    "sliders": {
+      "pitch": 980,
+      "slide": 6,
+      "duration": 0.12,
+      "crunch": 0,
+      "echo": 0.1,
+      "waveform": "triangle"
+    },
+    "jingleNotes": [
+      {
+        "step": 0,
+        "midiNote": 76,
+        "durationMs": 65
+      },
+      {
+        "step": 1,
+        "midiNote": 83,
+        "durationMs": 110
+      }
+    ],
+    "zzfx": [
+      0.75,
+      0.04,
+      980,
+      0.005,
+      0.054,
+      0.066,
+      1,
+      1.2,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.1,
+      0.7,
+      0.01,
+      0
+    ],
+    "updatedAt": "2026-12-07T18:30:46.915Z"
+  },
+  "hero_hurt": {
+    "id": "hero_hurt",
+    "name": "Hero Hurt",
+    "prompt": "Classic SNES hero damage zap",
+    "category": "hazard",
+    "sliders": {
+      "pitch": 185,
+      "slide": -9,
+      "duration": 0.22,
+      "crunch": 0.35,
+      "echo": 0.05,
+      "waveform": "sawtooth"
+    },
+    "jingleNotes": [],
+    "zzfx": [
+      0.75,
+      0.04,
+      185,
+      0.005,
+      0.099,
+      0.121,
+      2,
+      1.2,
+      -9,
+      0,
+      0,
+      0,
+      0,
+      0.12,
+      0,
+      0.16,
+      0.05,
+      0.7,
+      0.01,
+      0
+    ],
+    "updatedAt": "2026-12-07T18:30:46.915Z"
+  },
+  "pot_shatter": {
+    "id": "pot_shatter",
+    "name": "Pot Shatter",
+    "prompt": "Clay pot smashing on stone floor",
+    "category": "puzzle",
+    "sliders": {
+      "pitch": 290,
+      "slide": -12,
+      "duration": 0.18,
+      "crunch": 0.55,
+      "echo": 0.08,
+      "waveform": "noise"
+    },
+    "jingleNotes": [],
+    "zzfx": [
+      0.75,
+      0.04,
+      290,
+      0.005,
+      0.081,
+      0.099,
+      4,
+      1.2,
+      -12,
+      0,
+      0,
+      0,
+      0,
+      0.55,
+      0,
+      0.25,
+      0.08,
+      0.7,
+      0.01,
+      0
+    ],
+    "updatedAt": "2026-12-07T18:30:46.914Z"
+  },
+  "secret_chime": {
+    "id": "secret_chime",
+    "name": "Secret Solved Chime",
+    "prompt": "Classic 8-note puzzle solved treasure chime",
+    "category": "puzzle",
+    "sliders": {
+      "pitch": 740,
+      "slide": 0,
+      "duration": 0.18,
+      "crunch": 0,
+      "echo": 0.15,
+      "waveform": "triangle"
+    },
+    "jingleNotes": [
+      {
+        "step": 0,
+        "midiNote": 67,
+        "durationMs": 90
+      },
+      {
+        "step": 1,
+        "midiNote": 66,
+        "durationMs": 90
+      },
+      {
+        "step": 2,
+        "midiNote": 63,
+        "durationMs": 90
+      },
+      {
+        "step": 3,
+        "midiNote": 57,
+        "durationMs": 90
+      },
+      {
+        "step": 4,
+        "midiNote": 56,
+        "durationMs": 90
+      },
+      {
+        "step": 5,
+        "midiNote": 64,
+        "durationMs": 90
+      },
+      {
+        "step": 6,
+        "midiNote": 68,
+        "durationMs": 90
+      },
+      {
+        "step": 7,
+        "midiNote": 72,
+        "durationMs": 220
+      }
+    ],
+    "zzfx": [
+      0.75,
+      0.04,
+      740,
+      0.005,
+      0.081,
+      0.099,
+      1,
+      1.2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.15,
+      0.7,
+      0.01,
+      0
+    ],
+    "updatedAt": "2026-12-07T18:30:46.915Z"
+  },
+  "shutter_slam": {
+    "id": "shutter_slam",
+    "name": "Shutter Slam",
+    "prompt": "Heavy iron dungeon gate slamming shut",
+    "category": "puzzle",
+    "sliders": {
+      "pitch": 95,
+      "slide": -6,
+      "duration": 0.32,
+      "crunch": 0.65,
+      "echo": 0.18,
+      "waveform": "noise"
+    },
+    "jingleNotes": [],
+    "zzfx": [
+      0.75,
+      0.04,
+      95,
+      0.005,
+      0.144,
+      0.176,
+      4,
+      1.2,
+      -6,
+      0,
+      0,
+      0,
+      0,
+      0.65,
+      0,
+      0.29,
+      0.18,
+      0.7,
+      0.01,
+      0
+    ],
+    "updatedAt": "2026-12-07T18:30:46.915Z"
+  },
+  "sword_slash": {
+    "id": "sword_slash",
+    "name": "Sword Slash",
+    "prompt": "Crisp SNES wooden sword swipe whoosh",
+    "category": "combat",
+    "sliders": {
+      "pitch": 520,
+      "slide": -14,
+      "duration": 0.12,
+      "crunch": 0.2,
+      "echo": 0.04,
+      "waveform": "noise"
+    },
+    "jingleNotes": [],
+    "zzfx": [
+      0.75,
+      0.04,
+      520,
+      0.005,
+      0.054,
+      0.066,
+      4,
+      1.2,
+      -14,
+      0,
+      0,
+      0,
+      0,
+      0.35,
+      0,
+      0.09,
+      0.04,
+      0.7,
+      0.01,
+      0
+    ],
+    "updatedAt": "2026-12-07T18:30:46.914Z"
+  }
+}

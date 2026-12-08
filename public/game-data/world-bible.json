@@ -1,0 +1,164 @@
+{
+  "id": "default",
+  "title": "Chronicles of Mosslight",
+  "subtitle": "A 16-Bit Action RPG Starter World",
+  "storySummary": "Long ago, the Mosslight Sanctum sealed away an ancient stone titan beneath Emerald Glade. Now tremors shake the valley, and a young hero must brave the Sanctum, claim the Boomerang, and restore peace so Blacksmith Mira can forge the Tempered Sword.",
+  "artStylePrefix": "16-bit SNES action RPG sprite, strict 3/4 top-down orthographic perspective matching Zelda A Link to the Past, crisp dark 1px outline, vibrant high-contrast shading, isolated on a solid flat #FF00FF magenta background, no drop shadow.",
+  "cameraAngleLock": "3/4 Top-Down Orthographic (16x16 SNES Grid)",
+  "palette": [
+    "#141418",
+    "#272736",
+    "#475569",
+    "#94a3b8",
+    "#e2e8f0",
+    "#ffffff",
+    "#7f1d1d",
+    "#dc2626",
+    "#f87171",
+    "#9a3412",
+    "#ea580c",
+    "#fb923c",
+    "#78350f",
+    "#b45309",
+    "#d97706",
+    "#eab308",
+    "#facc15",
+    "#fef08a",
+    "#14532d",
+    "#166534",
+    "#22c55e",
+    "#4ade80",
+    "#86efac",
+    "#065f46",
+    "#0f766e",
+    "#0284c7",
+    "#38bdf8",
+    "#1d4ed8",
+    "#312e81",
+    "#f6c89f",
+    "#d89b72",
+    "#c2693a"
+  ],
+  "startRoomId": "overworld_0_0",
+  "startTile": {
+    "x": 9,
+    "y": 10
+  },
+  "items": [
+    {
+      "id": "wooden_sword",
+      "name": "Hero Wooden Sword",
+      "description": "A sturdy practice blade for clearing bushes and slimes.",
+      "category": "weapon",
+      "unlockedByDefault": true
+    },
+    {
+      "id": "boomerang",
+      "name": "Gale Boomerang",
+      "description": "Arcs across gaps to stun enemies, grab loot, and trip distant crystal switches.",
+      "category": "tool",
+      "iconSpriteId": "item_boomerang",
+      "dungeonRewardIn": "dungeon_mosslight"
+    },
+    {
+      "id": "tempered_sword",
+      "name": "Tempered Blade",
+      "description": "Forged by Blacksmith Mira once Mosslight Sanctum is cleared. Doubles sword damage.",
+      "category": "upgrade"
+    },
+    {
+      "id": "lantern",
+      "name": "Ember Lantern",
+      "description": "Lights dark dungeon chambers and ignites wall braziers.",
+      "category": "tool"
+    },
+    {
+      "id": "bombs",
+      "name": "Blast Bombs",
+      "description": "Cracks weak stone walls and damages armored foes.",
+      "category": "tool"
+    },
+    {
+      "id": "bow",
+      "name": "Ranger Bow",
+      "description": "Fires arrows across wide chasms.",
+      "category": "tool"
+    }
+  ],
+  "questFlags": [
+    {
+      "id": "met_elder",
+      "label": "Met Elder Rowan",
+      "description": "Spoke with Elder Rowan in Emerald Glade.",
+      "defaultValue": false
+    },
+    {
+      "id": "cleared_crossing",
+      "label": "Cleared Blacksmith's Crossing",
+      "description": "Defeated the Octoroks east of Emerald Glade.",
+      "defaultValue": false
+    },
+    {
+      "id": "mosslight_boss_defeated",
+      "label": "Mosslight Boss Defeated",
+      "description": "Vanquished the Moss Golem inside Mosslight Sanctum.",
+      "defaultValue": false
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc_glade",
+      "name": "Emerald Glade",
+      "biome": "village",
+      "description": "Peaceful sunlit clearing beside the hero cottage and the northern sanctum gate.",
+      "roomIds": [
+        "overworld_0_0",
+        "overworld_1_0"
+      ],
+      "musicTrackId": "track_overworld_emerald"
+    },
+    {
+      "id": "loc_sanctum",
+      "name": "Mosslight Sanctum",
+      "biome": "dungeon",
+      "description": "Overgrown stone temple hiding the Gale Boomerang and the awakened Moss Golem.",
+      "roomIds": [
+        "dungeon_moss_1",
+        "dungeon_moss_2",
+        "dungeon_moss_3",
+        "dungeon_moss_4",
+        "dungeon_moss_5"
+      ],
+      "musicTrackId": "track_dungeon_mosslight"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "npc_elder_rowan",
+      "name": "Elder Rowan",
+      "role": "Village Sage",
+      "spriteId": "npc_elder",
+      "locationId": "loc_glade",
+      "personality": "Warm, encouraging mentor who speaks in crisp adventure hints.",
+      "notes": "Guards the path north toward Mosslight Sanctum.",
+      "defaultDialog": [
+        "The ancient seal in Mosslight Sanctum has cracked!",
+        "Head north through the stone arch, and watch for floor switches!"
+      ]
+    },
+    {
+      "id": "npc_blacksmith_mira",
+      "name": "Blacksmith Mira",
+      "role": "Master Weaponsmith",
+      "spriteId": "npc_blacksmith",
+      "locationId": "loc_glade",
+      "personality": "Cheerful, fiery craftsperson proud of her anvil.",
+      "notes": "Upgrades the hero sword after mosslight_boss_defeated.",
+      "defaultDialog": [
+        "If you defeat the Moss Golem inside the Sanctum, I will forge you a Tempered Blade!"
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-07T18:30:45.950Z",
+  "projectId": "chronicles_of_mosslight"
+}

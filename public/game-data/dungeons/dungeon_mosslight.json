@@ -1,0 +1,96 @@
+{
+  "id": "dungeon_mosslight",
+  "name": "Mosslight Sanctum",
+  "theme": "Overgrown Stone Ruin & Crystal Locks",
+  "signatureItemId": "boomerang",
+  "entranceRoomId": "dungeon_moss_1",
+  "bossRoomId": "dungeon_moss_5",
+  "nodes": [
+    {
+      "id": "node_m1",
+      "roomId": "dungeon_moss_1",
+      "name": "Sanctum Foyer",
+      "gridX": 1,
+      "gridY": 1,
+      "role": "entrance",
+      "rewardType": "none",
+      "notes": "Central hub connecting East Guardroom, West Switch Hall, and North Boss Gate."
+    },
+    {
+      "id": "node_m2",
+      "roomId": "dungeon_moss_2",
+      "name": "Bramble Guardroom",
+      "gridX": 2,
+      "gridY": 1,
+      "role": "combat",
+      "rewardType": "small_key",
+      "notes": "Defeat both Stalfos skeletons to drop the Small Key."
+    },
+    {
+      "id": "node_m3",
+      "roomId": "dungeon_moss_3",
+      "name": "Sunken Switch Hall",
+      "gridX": 0,
+      "gridY": 1,
+      "role": "puzzle",
+      "rewardType": "none",
+      "notes": "Push the carved stone block onto the Sun Floor Switch to open the northern vault shutter."
+    },
+    {
+      "id": "node_m4",
+      "roomId": "dungeon_moss_4",
+      "name": "Sanctum Vault",
+      "gridX": 0,
+      "gridY": 0,
+      "role": "treasure",
+      "rewardType": "big_key",
+      "rewardItemId": "boomerang",
+      "notes": "Awards both the Gale Boomerang and the Sanctum Big Key."
+    },
+    {
+      "id": "node_m5",
+      "roomId": "dungeon_moss_5",
+      "name": "Moss Golem Sanctum",
+      "gridX": 1,
+      "gridY": 0,
+      "role": "boss",
+      "rewardType": "boss_heart",
+      "notes": "Locked behind the Big Key Door. Sets mosslight_boss_defeated upon victory."
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_m1_m2",
+      "fromRoomId": "dungeon_moss_1",
+      "toRoomId": "dungeon_moss_2",
+      "direction": "east",
+      "lockType": "open",
+      "bidirectional": true
+    },
+    {
+      "id": "edge_m1_m3",
+      "fromRoomId": "dungeon_moss_1",
+      "toRoomId": "dungeon_moss_3",
+      "direction": "west",
+      "lockType": "small_key",
+      "bidirectional": true
+    },
+    {
+      "id": "edge_m3_m4",
+      "fromRoomId": "dungeon_moss_3",
+      "toRoomId": "dungeon_moss_4",
+      "direction": "north",
+      "lockType": "shutter_switch",
+      "bidirectional": true
+    },
+    {
+      "id": "edge_m1_m5",
+      "fromRoomId": "dungeon_moss_1",
+      "toRoomId": "dungeon_moss_5",
+      "direction": "north",
+      "lockType": "big_key",
+      "bidirectional": true
+    }
+  ],
+  "updatedAt": "2026-12-07T18:30:46.919Z"
+}
